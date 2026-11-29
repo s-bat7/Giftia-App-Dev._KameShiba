@@ -63,3 +63,8 @@ jobs:
       - name: 'Deploy to Azure Functions'
         uses: Azure/functions-action@v1
         with:
+          app-name: 'func-gen13-step3-152'
+          package: release.zip
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_402333C40C6843CAB594CA33163A9165 }}
+          sku: 'flexconsumption'
+          remote-build: true
