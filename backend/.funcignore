@@ -1,0 +1,11 @@
+# 関数アプリに送らないもの
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+local.settings.json
+tests/
+scripts/
+*.sql
